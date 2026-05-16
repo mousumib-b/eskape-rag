@@ -1,0 +1,6 @@
+biopython
+openai
+transformers
+torch
+sentencepiece
+huggingface-hub
